@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Priyanshu%20Kumar%20Singh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=ML%20%26%20Full-Stack%20Developer&descSize=20&descAlignY=58" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,100:7c3aed&height=220&section=header&text=Priyanshu%20Kumar%20Singh&fontSize=44&fontColor=ffffff&desc=ML%20%26%20Full-Stack%20Developer&descAlignY=58" alt="header" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+GNN+%2B+LSTM+Models+%F0%9F%A7%A0;Machine+Learning+Developer+%F0%9F%93%8A;Full-Stack+Web+Developer+%F0%9F%92%BB;MCA+Student+%40+GEHU+Dehradun+%F0%9F%8E%93)](https://git.io/typing-svg)
 
